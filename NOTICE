@@ -1,0 +1,13 @@
+Claude Code ARTEX
+
+An independent community project. It is not affiliated with or endorsed by Anthropic
+(the maker of Claude Code) or by the ARTEX authors.
+
+The architecture adapts patterns from ARTEX (https://github.com/BaaRai/ARTEX, upstream
+https://github.com/Autumn-27, AGPL-3.0): the planner / worker / reporter / retester
+roles, the asset graph and exploration graph linked by anchors, the provenance rule that
+a target's account of itself cannot close a goal, the adversarial verification gate,
+the hard floor, and the untrusted-output boundary.
+
+The code in this repository is original; no ARTEX source code is included. Before you
+distribute it, read ARTEX's licence and decide what it means for your release.

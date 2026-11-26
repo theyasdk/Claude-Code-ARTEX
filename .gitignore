@@ -1,0 +1,30 @@
+# Engagement data never leaves this machine: scope notes, traffic, evidence, reports,
+# session material. Only the folder's README is part of the repository.
+engagements/*
+!engagements/README.md
+
+# Personal Claude Code settings (permissions you allowed for yourself).
+.claude/settings.local.json
+
+# Hook markers and other runtime scratch.
+.runtime/
+
+# Secrets that should never be committed anywhere in the tree.
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.local
+*.jar.json
+creds/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local reference material and older local tooling, not part of the release.
+ARTEX/
+artex/
+agent-framework/
+run-state.json
